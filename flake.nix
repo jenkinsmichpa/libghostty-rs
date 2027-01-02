@@ -52,6 +52,8 @@
           ++ pkgs.lib.optionals pkgs.stdenv.isLinux [
             "x86_64-unknown-linux-gnu"
             "x86_64-unknown-linux-musl"
+            "armv7-unknown-linux-gnueabihf"
+            "armv7-unknown-linux-musleabihf"
           ]
           ++ pkgs.lib.optionals pkgs.stdenv.isDarwin [
             # iOS builds go through the vendored zig xcframework path and
