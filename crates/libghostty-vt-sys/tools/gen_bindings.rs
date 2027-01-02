@@ -15,6 +15,14 @@ const TARGETS: &[(&str, &str)] = &[
     ("x86_64-unknown-linux-musl", "x86_64-unknown-linux-musl"),
     ("aarch64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"),
     ("aarch64-unknown-linux-musl", "aarch64-unknown-linux-musl"),
+    (
+        "armv7-unknown-linux-gnueabihf",
+        "armv7-unknown-linux-gnueabihf",
+    ),
+    (
+        "armv7-unknown-linux-musleabihf",
+        "armv7-unknown-linux-musleabihf",
+    ),
     ("aarch64-apple-darwin", "arm64-apple-darwin"),
     ("x86_64-apple-darwin", "x86_64-apple-darwin"),
     ("aarch64-apple-ios", "arm64-apple-ios"),
